@@ -2,7 +2,7 @@
   "name": "GridCraft",
   "version": "0.19.1",
   "release": "0.19.1",
-  "revision": 3,
+  "revision": 4,
   "revision_programs": "rebuilt",
   "upstream_version": "0.19.1 (main c0ee120a, 2026-11-12)",
   "drawer": "GridCraft",
@@ -11,7 +11,7 @@
     "GUI_RENDERER=AUTO"
   ],
   "icon_source": "work:assets/app-icon/hicolor/64x64/apps/ai.storyteller.gridcraft.png",
-  "source_archive": "GridCraft-0.19.1-r3-source.zip",
+  "source_archive": "GridCraft-0.19.1-r4-source.zip",
   "source_archive_exclude": [
     "AGENTS.md",
     "CLAUDE.md",
